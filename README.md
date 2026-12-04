@@ -102,3 +102,5 @@ The author distributes a signed package (`.mpspkg`). A listener sends it, with t
 ## Terms
 
 Plugins are written and distributed by their authors, under the [developer terms](https://mediaportalapp.com/terms/#developers).
+
+The documentation, types, schemas and examples in this repository are under the [MIT license](LICENSE): copy the examples into your own plugin freely.
